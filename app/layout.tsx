@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "PromptShell",
-  description: "Intelligent Terminal Assistant",
+  description: "Smart Terminal Assistant",
   icons: {
     icon: "/logo.svg",
   },
